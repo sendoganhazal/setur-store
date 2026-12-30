@@ -7,6 +7,12 @@ import { dictionaries } from '@/lib/i18n';
 import { getPreferences } from '@/lib/preferences';
 import StyledRegistry from '@/lib/registry';
 import './globals.css';
+import { Urbanist } from 'next/font/google';
+const urbanist = Urbanist({
+  subsets: ['latin', 'latin-ext'],
+  variable: '--font-urbanist',
+  display: 'swap',
+});
 
 export async function generateMetadata(): Promise<Metadata> {
   const { locale } = await getPreferences();
@@ -18,7 +24,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
   const { locale, theme } = await getPreferences();
 
   return (
-    <html lang={locale} data-theme={theme}>
+    <html lang={locale} data-theme={theme} className={urbanist.variable}>
       <body>
         <StyledRegistry>
           <PreferencesProvider initialLocale={locale} initialTheme={theme}>
