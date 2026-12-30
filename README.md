@@ -43,13 +43,14 @@ npm run test:coverage
 ```
 
 ```
+ PASS  src/__tests__/components.test.tsx
 -------------------------|---------|----------|---------|---------|-------------------
 File                     | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
 -------------------------|---------|----------|---------|---------|-------------------
-All files                |   77.09 |    81.19 |   80.76 |   77.98 |                   
+All files                |    76.6 |    81.19 |   80.76 |    77.4 |                   
  app                     |       0 |      100 |       0 |       0 |                   
   error.tsx              |       0 |      100 |       0 |       0 | 3-8               
-  layout.tsx             |       0 |      100 |       0 |       0 | 3-18              
+  layout.tsx             |       0 |      100 |       0 |       0 | 3-24              
   not-found.tsx          |       0 |      100 |       0 |       0 | 1-6               
   page.tsx               |       0 |      100 |       0 |       0 | 1-12              
  app/cart                |       0 |      100 |       0 |       0 |                   
@@ -63,7 +64,7 @@ All files                |   77.09 |    81.19 |   80.76 |   77.98 |
   Rating.tsx             |     100 |      100 |     100 |     100 |                   
  components/molecules    |   94.59 |    76.92 |      90 |     100 |                   
   AddToCartButton.tsx    |   94.11 |      100 |      80 |     100 |                   
-  Pagination.tsx         |    92.3 |    83.33 |     100 |     100 | 35                
+  Pagination.tsx         |    92.3 |    83.33 |     100 |     100 | 36                
   ProductCard.tsx        |     100 |    33.33 |     100 |     100 | 50-60             
  components/organisms    |     100 |      100 |     100 |     100 |                   
   CartView.tsx           |     100 |      100 |     100 |     100 |                   
@@ -85,7 +86,7 @@ All files                |   77.09 |    81.19 |   80.76 |   77.98 |
 Test Suites: 3 passed, 3 total
 Tests:       21 passed, 21 total
 Snapshots:   0 total
-Time:        1.92 s
+Time:        8.377 s
 Ran all test suites.
 ```
 
