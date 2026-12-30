@@ -18,7 +18,7 @@ export const Button = styled.button`
 `;
 
 export const GhostButton = styled(Button)`
-  background: transparent;
+  background: var(--surface);
   border-color: var(--border);
   color: var(--text);
 `;
